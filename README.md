@@ -90,13 +90,12 @@ Successfully developed, deployed, automated, and validated a cloud-based service
 ## Architecture Diagram
 
 ```mermaid
-flowchart TD
-    A[Cron - Every 60 seconds] --> B[Python Monitor]
-    B --> C[Nginx HTTP Health Check]
-    B --> D[Linux Disk Usage]
-    C --> E[Incident Management Logic]
-    D --> F[(MySQL Database)]
-    E --> F
-    F --> G[SQL Incident Report]
+graph TD
+    A["Cron every 60 seconds"] --> B["Python Monitor"]
+    B --> C["Nginx HTTP Health Check"]
+    B --> D["Linux Disk Usage"]
+    C --> E["Incident Management Logic"]
+    E --> F["MySQL Database"]
+    D --> F
+    F --> G["SQL Incident Report"]
 ```
-
